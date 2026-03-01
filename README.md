@@ -60,15 +60,7 @@ If you have any questions about the code, feel free to open an issue!
 </div>
 
 
-## The difference from previous works
-<div style="text-align: center;">
-    <img src="assets/paradigm_compare.gif" width=100% >
-</div>
 
-## Overall framework of DreamVLA
-<div style="text-align: center;">
-    <img src="assets/pipeline.gif" width=100% >
-</div>
 
 
 ## Clone this repo
